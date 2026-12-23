@@ -36,7 +36,8 @@ function render(){
   $('count').textContent=list.length+' entries';
   const out=$('results'); out.textContent='';
   for(const j of list){
-    const c=el('article',null,'job');
+    const c=el('article',null,'job'), head=el('div'), payBox=el('div'), info=el('div');
+    c.append(head,payBox,info);
     let nums=j.dist&&ZIPD[zip]?ZIPD[zip][j.dist]:null, when=nums&&nums.length?(nums.length>1?'Districts ':'District ')+nums.join(', ')+' in 2028':null;
     const local=ZIPD[zip]||{};
     if(j.title.startsWith('City Councilor')&&local.cc&&local.cc.length){
@@ -50,19 +51,19 @@ function render(){
       when=nums.map(d=>'District '+d+' in '+([2,3,4].includes(d)?2028:2030)).join('; ');
     }
     const noun=nums&&nums.length>1?'Districts ':'District ';
-    c.appendChild(el('h3',nums&&nums.length?j.title.split(', districts')[0]+', '+noun+nums.join(', '):j.title));
-    c.appendChild(el('p',NAMES[j.level]+' \u00B7 '+j.goal,'tag'));
-    c.appendChild(el('p',j.kind==='board'&&j.pay===null?'Pay not confirmed (boards are often volunteer)':money(j),j.pay===null?'small':'pay'));
-    if(j.payNote) c.appendChild(el('p',j.payNote,'small'));
+    head.appendChild(el('h3',nums&&nums.length?j.title.split(', districts')[0]+', '+noun+nums.join(', '):j.title));
+    head.appendChild(el('p',NAMES[j.level]+' \u00B7 '+j.goal,'tag'));
+    payBox.appendChild(el('p',j.kind==='board'&&j.pay===null?'Pay not confirmed (boards are often volunteer)':money(j),j.pay===null?'small':'pay'));
+    if(j.payNote) payBox.appendChild(el('p',j.payNote,'small'));
     const dl=el('dl');
     [['Up for election',when||j.up],['Seats',j.seats??'Not yet listed'],['Chosen by',j.how],['Term',j.term?j.term+' years':'Varies'],['Next election',j.next??(j.how.startsWith('Appointed')?'None (appointed)':'Not yet listed')],['GOP need',j.need?dots(j.need):'Not yet rated'],['Race popularity',j.pop?dots(j.pop):'Not yet rated'],['Hours a year',j.hours?j.hours+' (estimate)':'Not yet estimated']]
       .filter(([k,v])=>(j.kind!=='board'||k==='Chosen by')&&v!==undefined&&!(k==='Next election'&&(j.up||nums)))
-      .forEach(([k,v])=>{dl.appendChild(el('dt',k));dl.appendChild(el('dd',String(v)));});
-    c.appendChild(dl);
+      .forEach(([k,v])=>{const pair=el('div');pair.append(el('dt',k),el('dd',String(v)));dl.appendChild(pair);});
+    info.appendChild(dl);
     const links=el('p',null,'small');
     if(j.src){const a=el('a','Source');a.href=j.src;links.appendChild(a);links.appendChild(document.createTextNode(' \u00B7 '));}
     const fix=el('a','Suggest a correction');fix.href='mailto:data@occupy.gop?subject='+encodeURIComponent('Correction: '+j.title);links.appendChild(fix);
-    c.appendChild(links); out.appendChild(c);
+    info.appendChild(links); out.appendChild(c);
   }
 }
 ['level','kind','sort'].forEach(id=>$(id).addEventListener('input',render));
