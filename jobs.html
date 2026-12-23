@@ -15,15 +15,22 @@
 <h1>Jobs</h1>
 <p class="tagline">This country won't be yours until you run for it.</p>
 <p class="blurb">Unlike all the other job postings out there, these are absolutely real. Instead of sending off resumes with cover letters, you have to shake a lot of hands and win a lot of votes.</p>
+<form id="find" class="filters">
+<label>Your ZIP code<input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="87102"></label>
+<button class="btn" type="submit">Show my jobs</button>
+</form>
+<p id="zipmsg" class="small" role="alert"></p>
+<div id="after" hidden>
 <div class="filters">
-<label>ZIP code<input id="zip" inputmode="numeric" maxlength="5" placeholder="87102"></label>
 <label>Level<select id="level"><option value="all">All levels</option><option value="city">Local</option><option value="county">County</option><option value="state">State</option><option value="federal">Federal</option></select></label>
 <label>Type<select id="kind"><option value="all">Everything</option><option value="office">Major offices</option><option value="elected">Other elected seats</option><option value="board">Boards and commissions</option></select></label>
 <label>Sort by<select id="sort"><option value="level">Level</option><option value="pay">Highest pay</option><option value="need">GOP need</option><option value="pop">Least popular race</option></select></label>
 </div>
 <p id="note" class="small" role="status"></p>
 <p id="count" class="small"></p>
+<p class="small">Districts are matched by ZIP code area, so a ZIP can touch more than one. Check your voter card to see which one is yours.</p>
 <div id="results"></div>
+</div>
 <noscript><p>Turn on JavaScript to search the list.</p></noscript>
 <h2>How much of the country we cover</h2>
 <div class="scroll"><table><thead><tr><th>Level</th><th>Covered</th><th>Places started</th><th>Entries with pay filled in</th></tr></thead><tbody id="coverage"></tbody></table></div>

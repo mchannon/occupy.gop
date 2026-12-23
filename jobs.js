@@ -12,10 +12,12 @@ for(const k of ['city','county','state','federal']){
   [k==='city'?'Local':k[0].toUpperCase()+k.slice(1), k==='federal'?'100% of elected; appointees not yet itemized':shown+'%', have.toLocaleString()+' of '+total.toLocaleString()+' '+what, paid+' of '+list.length].forEach(t=>tr.appendChild(el('td',t)));
   cov.appendChild(tr);
 }
+let zip=null;
 function render(){
-  const zip=$('zip').value.trim(), level=$('level').value, kind=$('kind').value, sort=$('sort').value, note=$('note');
+  if(!zip) return;
+  const  level=$('level').value, kind=$('kind').value, sort=$('sort').value, note=$('note');
   let allowed=['city','county','state','federal']; note.textContent='';
-  if(/^\d{5}$/.test(zip)){
+  {
     const inNM=/^(87\d{3}|88[0-4]\d{2})$/.test(zip);
     allowed=['federal'];
     if(inNM) allowed.push('state');
@@ -25,9 +27,9 @@ function render(){
       :allowed.includes('city')?'ZIP codes cross boundaries. Check your address before filing for a city or county seat.'
       :allowed.includes('county')?'Showing county, state and federal offices. Check your address for city limits.'
       :'Showing state and federal offices. Help us add your county and town.';
-  } else if(zip) note.textContent='Enter a 5-digit ZIP code.';
+  }
   const village={'87107':'losranchos','87114':'losranchos','87059':'tijeras'}[zip];
-  const here=j=>!/^\d{5}$/.test(zip)||(j.area==='abq'?CITY_ZIPS.includes(zip):j.area==='losranchos'||j.area==='tijeras'?village===j.area:allowed.includes(j.level));
+  const here=j=>(j.area==='abq'?CITY_ZIPS.includes(zip):j.area==='losranchos'||j.area==='tijeras'?village===j.area:allowed.includes(j.level));
   if(COUNTY_ZIPS.includes(zip)&&!allowed.includes('city')) allowed.push('city');
   let list=JOBS.filter(j=>allowed.includes(j.level)&&here(j)&&(kind==='all'||j.kind===kind)&&(level==='all'||j.level===level));
   if(sort!=='level') list=[...list].sort((a,b)=>sort==='pay'?(b.pay??-1)-(a.pay??-1):sort==='need'?(b.need??-1)-(a.need??-1):(a.pop??9)-(b.pop??9));
@@ -35,13 +37,26 @@ function render(){
   const out=$('results'); out.textContent='';
   for(const j of list){
     const c=el('article',null,'job');
-    c.appendChild(el('h3',j.title));
+    let nums=j.dist&&ZIPD[zip]?ZIPD[zip][j.dist]:null, when=nums&&nums.length?(nums.length>1?'Districts ':'District ')+nums.join(', ')+' in 2028':null;
+    const local=ZIPD[zip]||{};
+    if(j.title.startsWith('City Councilor')&&local.cc&&local.cc.length){
+      const even=j.title.includes('2, 4, 6, 8');
+      nums=local.cc.filter(d=>(d%2===0)===even);
+      if(!nums.length) continue;
+      when=(nums.length>1?'Districts ':'District ')+nums.join(', ')+' in '+(even?2027:2029);
+    }
+    if(j.title==='County Commissioner'&&local.bc&&local.bc.length){
+      nums=local.bc;
+      when=nums.map(d=>'District '+d+' in '+([2,3,4].includes(d)?2028:2030)).join('; ');
+    }
+    const noun=nums&&nums.length>1?'Districts ':'District ';
+    c.appendChild(el('h3',nums&&nums.length?j.title.split(', districts')[0]+', '+noun+nums.join(', '):j.title));
     c.appendChild(el('p',NAMES[j.level]+' \u00B7 '+j.goal,'tag'));
     c.appendChild(el('p',j.kind==='board'&&j.pay===null?'Pay not confirmed (boards are often volunteer)':money(j),j.pay===null?'small':'pay'));
     if(j.payNote) c.appendChild(el('p',j.payNote,'small'));
     const dl=el('dl');
-    [['Seats',j.seats??'Not yet listed'],['Chosen by',j.how],['Term',j.term?j.term+' years':'Varies'],['Next election',j.next??(j.how.startsWith('Appointed')?'None (appointed)':'Not yet listed')],['GOP need',j.need?dots(j.need):'Not yet rated'],['Race popularity',j.pop?dots(j.pop):'Not yet rated'],['Hours a year',j.hours?j.hours+' (estimate)':'Not yet estimated']]
-      .filter(([k])=>j.kind!=='board'||k==='Chosen by')
+    [['Up for election',when||j.up],['Seats',j.seats??'Not yet listed'],['Chosen by',j.how],['Term',j.term?j.term+' years':'Varies'],['Next election',j.next??(j.how.startsWith('Appointed')?'None (appointed)':'Not yet listed')],['GOP need',j.need?dots(j.need):'Not yet rated'],['Race popularity',j.pop?dots(j.pop):'Not yet rated'],['Hours a year',j.hours?j.hours+' (estimate)':'Not yet estimated']]
+      .filter(([k,v])=>(j.kind!=='board'||k==='Chosen by')&&v!==undefined&&!(k==='Next election'&&(j.up||nums)))
       .forEach(([k,v])=>{dl.appendChild(el('dt',k));dl.appendChild(el('dd',String(v)));});
     c.appendChild(dl);
     const links=el('p',null,'small');
@@ -50,6 +65,13 @@ function render(){
     c.appendChild(links); out.appendChild(c);
   }
 }
-['zip','level','kind','sort'].forEach(id=>$(id).addEventListener('input',render));
-render();
+['level','kind','sort'].forEach(id=>$(id).addEventListener('input',render));
+$('find').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=$('zip').value.trim(), ok=/^\d{5}$/.test(v);
+  zip=ok?v:null;
+  $('after').hidden=!ok;
+  if(ok) render(); else $('zipmsg').textContent='Enter a 5-digit ZIP code.';
+  if(ok) $('zipmsg').textContent='';
+});
 })();

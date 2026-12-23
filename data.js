@@ -14,7 +14,8 @@ const JOBS=[
   "hours": "2,000-3,000",
   "src": "https://www.cabq.gov/audit/documents/2025-cisc-report-1.pdf/@@download/file/2025%20CISC%20Report.pdf",
   "kind": "office",
-  "area": "abq"
+  "area": "abq",
+  "dist": null
  },
  {
   "level": "city",
@@ -31,7 +32,9 @@ const JOBS=[
   "hours": "800-1,500",
   "src": "https://www.cabq.gov/audit/documents/2025-cisc-report-1.pdf/@@download/file/2025%20CISC%20Report.pdf",
   "kind": "office",
-  "area": "abq"
+  "area": "abq",
+  "up": "Districts 2, 4, 6 and 8, 2027",
+  "dist": null
  },
  {
   "level": "city",
@@ -48,7 +51,9 @@ const JOBS=[
   "hours": "800-1,500",
   "src": "https://www.cabq.gov/audit/documents/2025-cisc-report-1.pdf/@@download/file/2025%20CISC%20Report.pdf",
   "kind": "office",
-  "area": "abq"
+  "area": "abq",
+  "up": "Districts 1, 3, 5, 7 and 9, 2029",
+  "dist": null
  },
  {
   "level": "city",
@@ -65,7 +70,8 @@ const JOBS=[
   "hours": "300-800",
   "src": "https://law.justia.com/codes/new-mexico/2021/chapter-22/article-5/section-22-5-5/",
   "kind": "office",
-  "area": "abq"
+  "area": "abq",
+  "dist": null
  },
  {
   "level": "county",
@@ -82,7 +88,9 @@ const JOBS=[
   "hours": "800-1,500",
   "src": "https://www.yahoo.com/news/commissioners-approve-raises-bernalillo-county-040300158.html",
   "kind": "office",
-  "area": "county"
+  "area": "county",
+  "up": "Districts 2, 3 and 4 in 2028; 1 and 5 in 2030",
+  "dist": null
  },
  {
   "level": "county",
@@ -99,7 +107,8 @@ const JOBS=[
   "hours": "2,000-3,000",
   "src": "https://www.yahoo.com/news/commissioners-approve-raises-bernalillo-county-040300158.html",
   "kind": "office",
-  "area": "county"
+  "area": "county",
+  "dist": null
  },
  {
   "level": "county",
@@ -116,7 +125,8 @@ const JOBS=[
   "hours": "2,000",
   "src": "https://www.yahoo.com/news/commissioners-approve-raises-bernalillo-county-040300158.html",
   "kind": "office",
-  "area": "county"
+  "area": "county",
+  "dist": null
  },
  {
   "level": "county",
@@ -133,7 +143,8 @@ const JOBS=[
   "hours": "2,000",
   "src": "https://www.yahoo.com/news/commissioners-approve-raises-bernalillo-county-040300158.html",
   "kind": "office",
-  "area": "county"
+  "area": "county",
+  "dist": null
  },
  {
   "level": "county",
@@ -150,7 +161,8 @@ const JOBS=[
   "hours": "2,000",
   "src": "https://www.yahoo.com/news/commissioners-approve-raises-bernalillo-county-040300158.html",
   "kind": "office",
-  "area": "county"
+  "area": "county",
+  "dist": null
  },
  {
   "level": "county",
@@ -167,7 +179,8 @@ const JOBS=[
   "hours": "500-1,000",
   "src": "https://www.yahoo.com/news/commissioners-approve-raises-bernalillo-county-040300158.html",
   "kind": "office",
-  "area": "county"
+  "area": "county",
+  "dist": null
  },
  {
   "level": "county",
@@ -184,7 +197,8 @@ const JOBS=[
   "hours": "2,000-3,000",
   "src": null,
   "kind": "office",
-  "area": "county"
+  "area": "county",
+  "dist": null
  },
  {
   "level": "county",
@@ -201,7 +215,8 @@ const JOBS=[
   "hours": "2,000",
   "src": "https://humanresources.nmcourts.gov/wp-content/uploads/sites/63/2026/05/Judges-Job-Classification-and-Pay-Schedule-FY2027-1.pdf",
   "kind": "office",
-  "area": "county"
+  "area": "county",
+  "dist": null
  },
  {
   "level": "state",
@@ -218,7 +233,8 @@ const JOBS=[
   "hours": "2,500-3,500",
   "src": "https://codes.findlaw.com/nm/chapter-8-elected-officials/nm-st-sect-8-1-1/",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -235,7 +251,8 @@ const JOBS=[
   "hours": "1,500-2,000",
   "src": "https://codes.findlaw.com/nm/chapter-8-elected-officials/nm-st-sect-8-1-1/",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -252,7 +269,8 @@ const JOBS=[
   "hours": "2,000-3,000",
   "src": "https://codes.findlaw.com/nm/chapter-8-elected-officials/nm-st-sect-8-1-1/",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -269,7 +287,8 @@ const JOBS=[
   "hours": "2,000-2,500",
   "src": "https://codes.findlaw.com/nm/chapter-8-elected-officials/nm-st-sect-8-1-1/",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -286,7 +305,8 @@ const JOBS=[
   "hours": "2,000",
   "src": "https://codes.findlaw.com/nm/chapter-8-elected-officials/nm-st-sect-8-1-1/",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -303,7 +323,8 @@ const JOBS=[
   "hours": "2,000",
   "src": "https://codes.findlaw.com/nm/chapter-8-elected-officials/nm-st-sect-8-1-1/",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -320,7 +341,8 @@ const JOBS=[
   "hours": "2,000-2,500",
   "src": "https://codes.findlaw.com/nm/chapter-8-elected-officials/nm-st-sect-8-1-1/",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -331,13 +353,15 @@ const JOBS=[
   "how": "Partisan election by district",
   "term": 2,
   "next": "2028",
-  "goal": "Pickup",
+  "goal": "Mixed: see district",
   "need": 5,
   "pop": 2,
   "hours": "500-1,000",
   "src": "https://sourcenm.com/2026/11/03/new-mexico-voters-approve-paying-state-legislators",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "up": "All 70 districts, 2028",
+  "dist": "h"
  },
  {
   "level": "state",
@@ -348,13 +372,15 @@ const JOBS=[
   "how": "Partisan election by district",
   "term": 4,
   "next": "2028",
-  "goal": "Pickup",
+  "goal": "Mixed: see district",
   "need": 5,
   "pop": 2,
   "hours": "500-1,000",
   "src": "https://sourcenm.com/2026/11/03/new-mexico-voters-approve-paying-state-legislators",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "up": "All 42 districts, 2028",
+  "dist": "s"
  },
  {
   "level": "state",
@@ -371,7 +397,8 @@ const JOBS=[
   "hours": "200-600",
   "src": null,
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -388,7 +415,8 @@ const JOBS=[
   "hours": "2,000-2,500",
   "src": "https://humanresources.nmcourts.gov/wp-content/uploads/sites/63/2026/05/Judges-Job-Classification-and-Pay-Schedule-FY2027-1.pdf",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -405,7 +433,8 @@ const JOBS=[
   "hours": "2,000-2,500",
   "src": "https://humanresources.nmcourts.gov/wp-content/uploads/sites/63/2026/05/Judges-Job-Classification-and-Pay-Schedule-FY2027-1.pdf",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -422,7 +451,8 @@ const JOBS=[
   "hours": "2,000-2,500",
   "src": "https://humanresources.nmcourts.gov/wp-content/uploads/sites/63/2026/05/Judges-Job-Classification-and-Pay-Schedule-FY2027-1.pdf",
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "state",
@@ -439,7 +469,8 @@ const JOBS=[
   "hours": "2,000",
   "src": null,
   "kind": "office",
-  "area": "state"
+  "area": "state",
+  "dist": null
  },
  {
   "level": "federal",
@@ -456,7 +487,8 @@ const JOBS=[
   "hours": "3,000+",
   "src": "https://ntu.org/foundation/tax-page/salaries-for-members-of-congress-supreme-court-justices-and-the-president",
   "kind": "office",
-  "area": "federal"
+  "area": "federal",
+  "dist": null
  },
  {
   "level": "federal",
@@ -473,7 +505,8 @@ const JOBS=[
   "hours": "2,500+",
   "src": "https://ntu.org/foundation/tax-page/salaries-for-members-of-congress-supreme-court-justices-and-the-president",
   "kind": "office",
-  "area": "federal"
+  "area": "federal",
+  "dist": null
  },
  {
   "level": "federal",
@@ -490,7 +523,9 @@ const JOBS=[
   "hours": "2,500-3,500",
   "src": "https://clerk.house.gov/documents/Salary.pdf",
   "kind": "office",
-  "area": "federal"
+  "area": "federal",
+  "up": "Seat held by Martin Heinrich, 2030. Seat held by Ben Ray Luj\u00e1n, 2032",
+  "dist": null
  },
  {
   "level": "federal",
@@ -507,7 +542,9 @@ const JOBS=[
   "hours": "2,500-3,500",
   "src": "https://clerk.house.gov/documents/Salary.pdf",
   "kind": "office",
-  "area": "federal"
+  "area": "federal",
+  "up": "NM Districts 1, 2 and 3, 2028",
+  "dist": "c"
  },
  {
   "level": "federal",
@@ -524,7 +561,8 @@ const JOBS=[
   "hours": "2,000+",
   "src": "https://www.opm.gov/escs/",
   "kind": "office",
-  "area": "federal"
+  "area": "federal",
+  "dist": null
  },
  {
   "level": "city",
@@ -541,7 +579,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -558,7 +597,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -575,7 +615,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -592,7 +633,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -609,7 +651,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -626,7 +669,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -643,7 +687,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -660,7 +705,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -677,7 +723,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -694,7 +741,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -711,7 +759,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -728,7 +777,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -745,7 +795,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -762,7 +813,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -779,7 +831,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -796,7 +849,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -813,7 +867,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -830,7 +885,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -847,7 +903,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -864,7 +921,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -881,7 +939,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -898,7 +957,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -915,7 +975,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -932,7 +993,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -949,7 +1011,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -966,7 +1029,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -983,7 +1047,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1000,7 +1065,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1017,7 +1083,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1034,7 +1101,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1051,7 +1119,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1068,7 +1137,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1085,7 +1155,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1102,7 +1173,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1119,7 +1191,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1136,7 +1209,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1153,7 +1227,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1170,7 +1245,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1187,7 +1263,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1204,7 +1281,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1221,7 +1299,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1238,7 +1317,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1255,7 +1335,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1272,7 +1353,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1289,7 +1371,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1306,7 +1389,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1323,7 +1407,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1340,7 +1425,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1357,7 +1443,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1374,7 +1461,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1391,7 +1479,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1408,7 +1497,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1425,7 +1515,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1442,7 +1533,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1459,7 +1551,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "city",
@@ -1476,7 +1569,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/clerk/boards-commissions"
+  "src": "https://www.cabq.gov/clerk/boards-commissions",
+  "dist": null
  },
  {
   "level": "county",
@@ -1493,7 +1587,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/addiction-treatment-advisory-board/"
+  "src": "https://www.bernco.gov/boards-commissions/addiction-treatment-advisory-board/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1510,7 +1605,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/air-quality-control-board/"
+  "src": "https://www.bernco.gov/boards-commissions/air-quality-control-board/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1527,7 +1623,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/arts-board/"
+  "src": "https://www.bernco.gov/boards-commissions/arts-board/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1544,7 +1641,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/audit-committee/"
+  "src": "https://www.bernco.gov/boards-commissions/audit-committee/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1561,7 +1659,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf"
+  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf",
+  "dist": null
  },
  {
   "level": "county",
@@ -1578,7 +1677,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf"
+  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf",
+  "dist": null
  },
  {
   "level": "county",
@@ -1595,7 +1695,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf"
+  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf",
+  "dist": null
  },
  {
   "level": "county",
@@ -1612,7 +1713,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/board-of-registration/"
+  "src": "https://www.bernco.gov/boards-commissions/board-of-registration/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1629,7 +1731,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/capital-improvement-advisory-committee/"
+  "src": "https://www.bernco.gov/boards-commissions/capital-improvement-advisory-committee/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1646,7 +1749,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/code-of-conduct-review-board/"
+  "src": "https://www.bernco.gov/boards-commissions/code-of-conduct-review-board/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1663,7 +1767,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/county-fire-code-board-of-appeals/"
+  "src": "https://www.bernco.gov/boards-commissions/county-fire-code-board-of-appeals/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1680,7 +1785,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/county-planning-commission/"
+  "src": "https://www.bernco.gov/boards-commissions/county-planning-commission/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1697,7 +1803,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/detention-facility-management-oversight-board/"
+  "src": "https://www.bernco.gov/boards-commissions/detention-facility-management-oversight-board/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1714,7 +1821,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/dwi-planning-council/"
+  "src": "https://www.bernco.gov/boards-commissions/dwi-planning-council/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1731,7 +1839,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf"
+  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf",
+  "dist": null
  },
  {
   "level": "county",
@@ -1748,7 +1857,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf"
+  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf",
+  "dist": null
  },
  {
   "level": "county",
@@ -1765,7 +1875,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/library-board/"
+  "src": "https://www.bernco.gov/boards-commissions/library-board/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1782,7 +1893,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/"
+  "src": "https://www.bernco.gov/boards-commissions/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1799,7 +1911,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/older-americans-advisory-council/"
+  "src": "https://www.bernco.gov/boards-commissions/older-americans-advisory-council/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1816,7 +1929,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/public-works-selection-advisory-board/"
+  "src": "https://www.bernco.gov/boards-commissions/public-works-selection-advisory-board/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1833,7 +1947,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/senior-affairs-advisory-council/"
+  "src": "https://www.bernco.gov/boards-commissions/senior-affairs-advisory-council/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1850,7 +1965,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf"
+  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf",
+  "dist": null
  },
  {
   "level": "county",
@@ -1867,7 +1983,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf"
+  "src": "https://www.bernco.gov/government/wp-content/uploads/sites/38/2026/01/Ordinance-2026-1-Signed.pdf",
+  "dist": null
  },
  {
   "level": "county",
@@ -1884,7 +2001,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/unmh-board-of-trustees/"
+  "src": "https://www.bernco.gov/boards-commissions/unmh-board-of-trustees/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1901,7 +2019,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/valuation-protest-board/"
+  "src": "https://www.bernco.gov/boards-commissions/valuation-protest-board/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1918,7 +2037,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/water-protection-advisory-board/"
+  "src": "https://www.bernco.gov/boards-commissions/water-protection-advisory-board/",
+  "dist": null
  },
  {
   "level": "county",
@@ -1935,7 +2055,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.bernco.gov/boards-commissions/youth-sports-commission/"
+  "src": "https://www.bernco.gov/boards-commissions/youth-sports-commission/",
+  "dist": null
  },
  {
   "level": "city",
@@ -1952,7 +2073,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://nmpoliticalreport.com/2025/10/06/how-and-where-to-vote-in-the-city-election-in-2025/"
+  "src": "https://nmpoliticalreport.com/2025/10/06/how-and-where-to-vote-in-the-city-election-in-2025/",
+  "dist": null
  },
  {
   "level": "city",
@@ -1969,7 +2091,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.mrcog-nm.gov/195/Water-Management-Agencies"
+  "src": "https://www.mrcog-nm.gov/195/Water-Management-Agencies",
+  "dist": null
  },
  {
   "level": "city",
@@ -1986,7 +2109,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.mrgcd.com/board-election-information/"
+  "src": "https://www.mrgcd.com/board-election-information/",
+  "dist": null
  },
  {
   "level": "city",
@@ -2003,7 +2127,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.coronadoswcdnm.gov/uploads/4/2/7/5/42758245/nm_district_act.pdf"
+  "src": "https://www.coronadoswcdnm.gov/uploads/4/2/7/5/42758245/nm_district_act.pdf",
+  "dist": null
  },
  {
   "level": "city",
@@ -2020,7 +2145,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.coronadoswcdnm.gov/uploads/4/2/7/5/42758245/nm_district_act.pdf"
+  "src": "https://www.coronadoswcdnm.gov/uploads/4/2/7/5/42758245/nm_district_act.pdf",
+  "dist": null
  },
  {
   "level": "city",
@@ -2037,7 +2163,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.coronadoswcdnm.gov/uploads/4/2/7/5/42758245/nm_district_act.pdf"
+  "src": "https://www.coronadoswcdnm.gov/uploads/4/2/7/5/42758245/nm_district_act.pdf",
+  "dist": null
  },
  {
   "level": "city",
@@ -2054,7 +2181,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://nmpoliticalreport.com/2025/10/06/how-and-where-to-vote-in-the-city-election-in-2025/"
+  "src": "https://nmpoliticalreport.com/2025/10/06/how-and-where-to-vote-in-the-city-election-in-2025/",
+  "dist": null
  },
  {
   "level": "city",
@@ -2071,7 +2199,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://law.justia.com/codes/new-mexico/2021/chapter-22/article-5/section-22-5-5/"
+  "src": "https://law.justia.com/codes/new-mexico/2021/chapter-22/article-5/section-22-5-5/",
+  "dist": null
  },
  {
   "level": "city",
@@ -2088,7 +2217,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": null
+  "src": null,
+  "dist": null
  },
  {
   "level": "city",
@@ -2105,7 +2235,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": null
+  "src": null,
+  "dist": null
  },
  {
   "level": "city",
@@ -2122,7 +2253,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/council/documents/3-23-26-mesa-del-sol-tidd-agenda.pdf"
+  "src": "https://www.cabq.gov/council/documents/3-23-26-mesa-del-sol-tidd-agenda.pdf",
+  "dist": null
  },
  {
   "level": "city",
@@ -2139,7 +2271,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/council/documents/4-16-26-winrock-tidd-agenda-final.pdf/@@download/file/4-16-26%20Winrock%20TIDD%20Agenda-FINAL.pdf"
+  "src": "https://www.cabq.gov/council/documents/4-16-26-winrock-tidd-agenda-final.pdf/@@download/file/4-16-26%20Winrock%20TIDD%20Agenda-FINAL.pdf",
+  "dist": null
  },
  {
   "level": "city",
@@ -2156,7 +2289,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/council/documents?b_start%3Aint=2880"
+  "src": "https://www.cabq.gov/council/documents?b_start%3Aint=2880",
+  "dist": null
  },
  {
   "level": "city",
@@ -2173,7 +2307,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://www.cabq.gov/council/documents?b_start%3Aint=2700"
+  "src": "https://www.cabq.gov/council/documents?b_start%3Aint=2700",
+  "dist": null
  },
  {
   "level": "city",
@@ -2190,7 +2325,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://corralescomment.com/2023/11/03/los-ranchos-low-down-includes-spending-elections-administrator-exit/"
+  "src": "https://corralescomment.com/2023/11/03/los-ranchos-low-down-includes-spending-elections-administrator-exit/",
+  "dist": null
  },
  {
   "level": "city",
@@ -2207,7 +2343,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://corralescomment.com/2023/11/03/los-ranchos-low-down-includes-spending-elections-administrator-exit/"
+  "src": "https://corralescomment.com/2023/11/03/los-ranchos-low-down-includes-spending-elections-administrator-exit/",
+  "dist": null
  },
  {
   "level": "city",
@@ -2224,7 +2361,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://nmpoliticalreport.com/2025/10/06/how-and-where-to-vote-in-the-city-election-in-2025/"
+  "src": "https://nmpoliticalreport.com/2025/10/06/how-and-where-to-vote-in-the-city-election-in-2025/",
+  "dist": null
  },
  {
   "level": "city",
@@ -2241,7 +2379,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": null
+  "src": null,
+  "dist": null
  },
  {
   "level": "city",
@@ -2258,7 +2397,8 @@ const JOBS=[
   "need": null,
   "pop": null,
   "hours": null,
-  "src": "https://nmpoliticalreport.com/2025/10/06/how-and-where-to-vote-in-the-city-election-in-2025/"
+  "src": "https://nmpoliticalreport.com/2025/10/06/how-and-where-to-vote-in-the-city-election-in-2025/",
+  "dist": null
  },
  {
   "level": "county",
@@ -2275,7 +2415,8 @@ const JOBS=[
   "title": "Bernalillo County Estancia Basin Water Planning Committee",
   "pay": 0,
   "payNote": "Volunteer seat.",
-  "src": "https://www.bernco.gov/boards-commissions/estancia-basin-water-planning-committee/"
+  "src": "https://www.bernco.gov/boards-commissions/estancia-basin-water-planning-committee/",
+  "dist": null
  },
  {
   "level": "county",
@@ -2292,9 +2433,11 @@ const JOBS=[
   "title": "Bernalillo County Labor Relations Board",
   "pay": 0,
   "payNote": "Volunteer seat.",
-  "src": "https://www.bernco.gov/boards-commissions/labor-relations-board/"
+  "src": "https://www.bernco.gov/boards-commissions/labor-relations-board/",
+  "dist": null
  }
 ];
 const COUNTY_ZIPS=["87008", "87022", "87047", "87059", "87101", "87102", "87103", "87104", "87105", "87106", "87107", "87108", "87109", "87110", "87111", "87112", "87113", "87114", "87115", "87116", "87117", "87119", "87120", "87121", "87122", "87123", "87125", "87131", "87151", "87153", "87154", "87158", "87165", "87176", "87181", "87184", "87185", "87187", "87190", "87191", "87192", "87193", "87194", "87195", "87196", "87197", "87198", "87199"];
 const CITY_ZIPS=["87101", "87102", "87103", "87104", "87105", "87106", "87107", "87108", "87109", "87110", "87111", "87112", "87113", "87114", "87115", "87116", "87119", "87120", "87121", "87122", "87123", "87125", "87131", "87151", "87153", "87154", "87158", "87165", "87176", "87181", "87184", "87185", "87187", "87190", "87191", "87192", "87193", "87194", "87195", "87196", "87197", "87198", "87199"];
 const COVER={"city": [3, 35705, "cities, towns and villages"], "county": [1, 3031, "county governments"], "state": [1, 50, "states"], "federal": [1, 1, "federal government (elected offices)"]};
+const ZIPD={"87108":{"h":[10,18,19],"s":[16,17],"c":[1],"cc":[6],"bc":[3]},"87104":{"h":[11,14],"s":[10,13],"c":[1],"cc":[2],"bc":[1,2]},"87109":{"h":[15,27,30],"s":[13,15,21],"c":[1],"cc":[4,7],"bc":[1,3,4]},"87825":{"h":[49,69],"s":[30,35],"c":[2],"cc":[],"bc":[]},"87014":{"h":[69],"s":[30],"c":[2],"cc":[],"bc":[]},"87045":{"h":[6,69],"s":[4,22],"c":[2,3],"cc":[],"bc":[]},"88419":{"h":[67],"s":[7,8],"c":[3],"cc":[],"bc":[]},"88101":{"h":[63,64,67],"s":[7,27],"c":[3],"cc":[],"bc":[]},"88048":{"h":[34,52],"s":[31,38],"c":[2],"cc":[],"bc":[]},"88003":{"h":[33,52],"s":[38],"c":[2],"cc":[],"bc":[]},"88033":{"h":[36],"s":[35],"c":[2],"cc":[],"bc":[]},"88032":{"h":[36],"s":[36],"c":[2],"cc":[],"bc":[]},"88256":{"h":[55],"s":[41,42],"c":[2],"cc":[],"bc":[]},"88022":{"h":[39],"s":[28],"c":[2],"cc":[],"bc":[]},"88431":{"h":[63,67,70],"s":[8],"c":[1,3],"cc":[],"bc":[]},"88410":{"h":[67],"s":[7,8],"c":[3],"cc":[],"bc":[]},"88426":{"h":[67],"s":[7,8],"c":[3],"cc":[],"bc":[]},"88252":{"h":[55],"s":[41],"c":[2],"cc":[],"bc":[]},"88301":{"h":[56,70],"s":[33,39],"c":[1],"cc":[],"bc":[]},"88318":{"h":[56,70],"s":[33,39],"c":[1],"cc":[],"bc":[]},"87544":{"h":[43],"s":[5,6],"c":[3],"cc":[],"bc":[]},"87319":{"h":[6,9],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87316":{"h":[6,9],"s":[4],"c":[3],"cc":[],"bc":[]},"87013":{"h":[41,65,69],"s":[22],"c":[3],"cc":[],"bc":[]},"79837":{"h":[54],"s":[34],"c":[2],"cc":[],"bc":[]},"88325":{"h":[51,54,56],"s":[33,34],"c":[2],"cc":[],"bc":[]},"88401":{"h":[67],"s":[7,8],"c":[3],"cc":[],"bc":[]},"87029":{"h":[41],"s":[22],"c":[3],"cc":[],"bc":[]},"87064":{"h":[41],"s":[22],"c":[3],"cc":[],"bc":[]},"87582":{"h":[40],"s":[5],"c":[3],"cc":[],"bc":[]},"87548":{"h":[41],"s":[5],"c":[3],"cc":[],"bc":[]},"88118":{"h":[63],"s":[27],"c":[3],"cc":[],"bc":[]},"88130":{"h":[63,64],"s":[27],"c":[3],"cc":[],"bc":[]},"87072":{"h":[65],"s":[22],"c":[3],"cc":[],"bc":[]},"87043":{"h":[50,65],"s":[9],"c":[1],"cc":[],"bc":[]},"87933":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"87514":{"h":[41,42],"s":[6],"c":[3],"cc":[],"bc":[]},"87553":{"h":[42],"s":[6],"c":[3],"cc":[],"bc":[]},"87529":{"h":[41,42],"s":[6],"c":[3],"cc":[],"bc":[]},"87512":{"h":[42],"s":[6,8],"c":[3],"cc":[],"bc":[]},"87070":{"h":[70],"s":[19],"c":[1],"cc":[],"bc":[]},"87023":{"h":[49],"s":[29],"c":[2],"cc":[],"bc":[]},"87106":{"h":[10,18],"s":[13,14,16],"c":[1,2],"cc":[2,6,7],"bc":[2,3]},"87111":{"h":[22,24,27,28,30,31],"s":[18,20,21],"c":[1],"cc":[4,7,8],"bc":[4,5]},"87117":{"h":[10],"s":[14,16],"c":[1],"cc":[],"bc":[2,3]},"87821":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"87827":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"87943":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"87038":{"h":[69],"s":[30],"c":[2],"cc":[],"bc":[]},"87020":{"h":[6,69],"s":[4,30],"c":[2],"cc":[],"bc":[]},"87315":{"h":[6],"s":[30],"c":[2],"cc":[],"bc":[]},"87051":{"h":[6,69],"s":[4,30],"c":[2],"cc":[],"bc":[]},"87005":{"h":[6],"s":[4],"c":[2],"cc":[],"bc":[]},"87729":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"87734":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88124":{"h":[63,67],"s":[7,27],"c":[3],"cc":[],"bc":[]},"88254":{"h":[66],"s":[34,42],"c":[2],"cc":[],"bc":[]},"88255":{"h":[66],"s":[42],"c":[2],"cc":[],"bc":[]},"88034":{"h":[39],"s":[35],"c":[2],"cc":[],"bc":[]},"88053":{"h":[39],"s":[28,35],"c":[2],"cc":[],"bc":[]},"87711":{"h":[63,70],"s":[8,39],"c":[1,3],"cc":[],"bc":[]},"88417":{"h":[63],"s":[8],"c":[1],"cc":[],"bc":[]},"88020":{"h":[32],"s":[28],"c":[2],"cc":[],"bc":[]},"88312":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"88338":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"88323":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"87375":{"h":[5,9],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87301":{"h":[5,6,9],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87317":{"h":[9],"s":[3],"c":[3],"cc":[],"bc":[]},"87325":{"h":[4,5,9],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87723":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"87742":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88349":{"h":[56],"s":[34],"c":[2],"cc":[],"bc":[]},"88330":{"h":[54],"s":[34],"c":[2],"cc":[],"bc":[]},"88342":{"h":[54],"s":[34],"c":[2],"cc":[],"bc":[]},"88121":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"88430":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"87012":{"h":[41],"s":[22],"c":[3],"cc":[],"bc":[]},"87523":{"h":[40],"s":[6],"c":[3],"cc":[],"bc":[]},"87046":{"h":[41],"s":[22],"c":[3],"cc":[],"bc":[]},"87041":{"h":[43,65],"s":[22],"c":[3],"cc":[],"bc":[]},"87052":{"h":[65],"s":[22],"c":[3],"cc":[],"bc":[]},"87044":{"h":[43,65],"s":[22],"c":[3],"cc":[],"bc":[]},"87053":{"h":[65],"s":[22],"c":[3],"cc":[],"bc":[]},"87124":{"h":[23,44,57,60],"s":[9,12,40],"c":[1,3],"cc":[],"bc":[]},"87027":{"h":[41],"s":[22],"c":[3],"cc":[],"bc":[]},"87037":{"h":[65,69],"s":[22],"c":[3],"cc":[],"bc":[]},"87455":{"h":[4,5],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87418":{"h":[1],"s":[3],"c":[3],"cc":[],"bc":[]},"87552":{"h":[70],"s":[39],"c":[3],"cc":[],"bc":[]},"87501":{"h":[46,47],"s":[25],"c":[3],"cc":[],"bc":[]},"87035":{"h":[22,50,70],"s":[19,39],"c":[1],"cc":[],"bc":[]},"87931":{"h":[38,49],"s":[35],"c":[2],"cc":[],"bc":[]},"88042":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"87556":{"h":[42],"s":[6,8],"c":[3],"cc":[],"bc":[]},"87557":{"h":[42],"s":[6],"c":[3],"cc":[],"bc":[]},"87032":{"h":[22],"s":[39],"c":[1],"cc":[],"bc":[]},"88436":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"87008":{"h":[20,22],"s":[19],"c":[1],"cc":[],"bc":[5]},"88232":{"h":[58],"s":[32,33],"c":[3],"cc":[],"bc":[]},"87740":{"h":[40,67],"s":[8],"c":[3],"cc":[],"bc":[]},"87710":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"87714":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"87749":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88119":{"h":[63],"s":[27],"c":[1],"cc":[],"bc":[]},"88136":{"h":[63],"s":[27],"c":[1],"cc":[],"bc":[]},"88046":{"h":[33],"s":[38],"c":[2],"cc":[],"bc":[]},"88024":{"h":[52],"s":[38],"c":[2],"cc":[],"bc":[]},"88210":{"h":[54,55,66],"s":[32,34,42],"c":[2,3],"cc":[],"bc":[]},"88045":{"h":[32,39],"s":[28,35],"c":[2],"cc":[],"bc":[]},"88028":{"h":[39],"s":[35],"c":[2],"cc":[],"bc":[]},"87724":{"h":[63],"s":[8],"c":[1],"cc":[],"bc":[]},"87730":{"h":[67],"s":[8],"c":[3],"cc":[],"bc":[]},"88056":{"h":[32],"s":[28],"c":[2],"cc":[],"bc":[]},"88242":{"h":[62,66],"s":[42],"c":[3],"cc":[],"bc":[]},"88346":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"88348":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"86515":{"h":[5,9],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87752":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"87735":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"87753":{"h":[40,70],"s":[8],"c":[3],"cc":[],"bc":[]},"87736":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"87715":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88352":{"h":[54,56],"s":[33,34],"c":[2],"cc":[],"bc":[]},"87554":{"h":[41],"s":[5],"c":[3],"cc":[],"bc":[]},"87578":{"h":[40],"s":[6],"c":[3],"cc":[],"bc":[]},"87521":{"h":[40,42],"s":[6],"c":[3],"cc":[],"bc":[]},"87530":{"h":[41],"s":[5],"c":[3],"cc":[],"bc":[]},"88125":{"h":[64],"s":[27],"c":[3],"cc":[],"bc":[]},"88113":{"h":[64],"s":[27],"c":[3],"cc":[],"bc":[]},"87025":{"h":[43,65],"s":[22],"c":[3],"cc":[],"bc":[]},"87499":{"h":[4,65,69],"s":[3,22],"c":[3],"cc":[],"bc":[]},"87461":{"h":[5],"s":[4],"c":[3],"cc":[],"bc":[]},"87562":{"h":[70],"s":[8,39],"c":[3],"cc":[],"bc":[]},"87508":{"h":[47,50],"s":[25,39],"c":[3],"cc":[],"bc":[]},"87505":{"h":[45,47,48],"s":[24,25],"c":[3],"cc":[],"bc":[]},"87939":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"87801":{"h":[38,49],"s":[29,35],"c":[2],"cc":[],"bc":[]},"87016":{"h":[22,70],"s":[39],"c":[1],"cc":[],"bc":[]},"87120":{"h":[16,17,26,29],"s":[10,23,26],"c":[1,2],"cc":[1,5],"bc":[1]},"87121":{"h":[10,26,29,69],"s":[11,14,22,23,30],"c":[2],"cc":[1,3],"bc":[1,2]},"87015":{"h":[22,50],"s":[19],"c":[1,3],"cc":[],"bc":[5]},"87048":{"h":[17,44],"s":[9],"c":[1],"cc":[],"bc":[4]},"88253":{"h":[54,58],"s":[32,34],"c":[2,3],"cc":[],"bc":[]},"87007":{"h":[69],"s":[30],"c":[2],"cc":[],"bc":[]},"87321":{"h":[6],"s":[4],"c":[2],"cc":[],"bc":[]},"87021":{"h":[6],"s":[4],"c":[2],"cc":[],"bc":[]},"87040":{"h":[69],"s":[30],"c":[2],"cc":[],"bc":[]},"88021":{"h":[34,52],"s":[31,38],"c":[2],"cc":[],"bc":[]},"88072":{"h":[52],"s":[31,38],"c":[2],"cc":[],"bc":[]},"87940":{"h":[32,38],"s":[35,36],"c":[2],"cc":[],"bc":[]},"88023":{"h":[39],"s":[28],"c":[2],"cc":[],"bc":[]},"88321":{"h":[63,70],"s":[8,39],"c":[1],"cc":[],"bc":[]},"88415":{"h":[67],"s":[7,8],"c":[3],"cc":[],"bc":[]},"87746":{"h":[67,70],"s":[8],"c":[3],"cc":[],"bc":[]},"88240":{"h":[61,62],"s":[41,42],"c":[2,3],"cc":[],"bc":[]},"88264":{"h":[61,66],"s":[41,42],"c":[3],"cc":[],"bc":[]},"88345":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"88341":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"88343":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"88324":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"88030":{"h":[32],"s":[28,35],"c":[2],"cc":[],"bc":[]},"87311":{"h":[5,6],"s":[3,4,22],"c":[3],"cc":[],"bc":[]},"87322":{"h":[5],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87310":{"h":[5],"s":[3],"c":[3],"cc":[],"bc":[]},"87313":{"h":[5,6,69],"s":[3,22],"c":[3],"cc":[],"bc":[]},"87312":{"h":[6,69],"s":[4,22],"c":[3],"cc":[],"bc":[]},"87712":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"87745":{"h":[40,70],"s":[8,39],"c":[3],"cc":[],"bc":[]},"87750":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88427":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"87520":{"h":[41,65],"s":[5,22],"c":[3],"cc":[],"bc":[]},"87566":{"h":[40],"s":[5],"c":[3],"cc":[],"bc":[]},"87537":{"h":[40,41],"s":[5],"c":[3],"cc":[],"bc":[]},"87511":{"h":[40],"s":[5,6],"c":[3],"cc":[],"bc":[]},"87515":{"h":[41],"s":[5],"c":[3],"cc":[],"bc":[]},"87577":{"h":[41],"s":[5,6],"c":[3],"cc":[],"bc":[]},"88132":{"h":[64],"s":[27],"c":[3],"cc":[],"bc":[]},"87083":{"h":[65],"s":[22],"c":[3],"cc":[],"bc":[]},"87018":{"h":[65],"s":[22],"c":[3],"cc":[],"bc":[]},"87402":{"h":[1,2],"s":[1,2],"c":[3],"cc":[],"bc":[]},"87415":{"h":[1],"s":[2],"c":[3],"cc":[],"bc":[]},"87930":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"87901":{"h":[38,49],"s":[35],"c":[2],"cc":[],"bc":[]},"87028":{"h":[49],"s":[29],"c":[2],"cc":[],"bc":[]},"87525":{"h":[42],"s":[6],"c":[3],"cc":[],"bc":[]},"87571":{"h":[41,42],"s":[6,8],"c":[3],"cc":[],"bc":[]},"87580":{"h":[41,42],"s":[6],"c":[3],"cc":[],"bc":[]},"88424":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"87112":{"h":[20,21,24,28],"s":[17,18,19,20],"c":[1],"cc":[7,8,9],"bc":[5]},"87047":{"h":[22,50],"s":[9,19],"c":[1,3],"cc":[],"bc":[5]},"87820":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"88201":{"h":[59,64,66],"s":[27],"c":[1,3],"cc":[],"bc":[]},"88116":{"h":[63,64],"s":[27],"c":[1,3],"cc":[],"bc":[]},"88344":{"h":[54],"s":[32,34],"c":[2],"cc":[],"bc":[]},"88339":{"h":[54,56],"s":[32,34],"c":[2],"cc":[],"bc":[]},"87034":{"h":[69],"s":[30],"c":[2],"cc":[],"bc":[]},"87323":{"h":[6,69],"s":[4,22],"c":[2,3],"cc":[],"bc":[]},"87049":{"h":[69],"s":[30],"c":[2],"cc":[],"bc":[]},"87728":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88120":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"88112":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"88081":{"h":[53,54],"s":[31,34],"c":[2],"cc":[],"bc":[]},"88011":{"h":[37,52,53],"s":[31,35,37],"c":[2],"cc":[],"bc":[]},"88001":{"h":[33,35,37,52],"s":[36,37,38],"c":[2],"cc":[],"bc":[]},"88044":{"h":[34],"s":[38],"c":[2],"cc":[],"bc":[]},"87936":{"h":[38,49],"s":[35,36],"c":[2],"cc":[],"bc":[]},"88220":{"h":[54,55,66],"s":[34,41,42],"c":[2],"cc":[],"bc":[]},"88061":{"h":[39],"s":[28,35],"c":[2],"cc":[],"bc":[]},"88049":{"h":[39],"s":[35],"c":[2],"cc":[],"bc":[]},"88435":{"h":[63],"s":[8],"c":[1],"cc":[],"bc":[]},"87743":{"h":[67],"s":[8],"c":[3],"cc":[],"bc":[]},"88231":{"h":[55,61],"s":[41],"c":[2],"cc":[],"bc":[]},"88114":{"h":[66],"s":[27],"c":[3],"cc":[],"bc":[]},"87326":{"h":[6,9],"s":[4],"c":[3],"cc":[],"bc":[]},"86504":{"h":[9],"s":[4],"c":[3],"cc":[],"bc":[]},"88337":{"h":[54,56],"s":[33],"c":[2],"cc":[],"bc":[]},"88347":{"h":[56],"s":[34],"c":[2],"cc":[],"bc":[]},"88434":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"87581":{"h":[41],"s":[5],"c":[3],"cc":[],"bc":[]},"87004":{"h":[23,44,65],"s":[9,22],"c":[1,3],"cc":[],"bc":[]},"87024":{"h":[43,65],"s":[22],"c":[3],"cc":[],"bc":[]},"87701":{"h":[40,70],"s":[8],"c":[3],"cc":[],"bc":[]},"87560":{"h":[70],"s":[8,39],"c":[3],"cc":[],"bc":[]},"87538":{"h":[70],"s":[8,39],"c":[3],"cc":[],"bc":[]},"87535":{"h":[47,50,70],"s":[25,39],"c":[3],"cc":[],"bc":[]},"88416":{"h":[67],"s":[8],"c":[3],"cc":[],"bc":[]},"87574":{"h":[46],"s":[25],"c":[3],"cc":[],"bc":[]},"87567":{"h":[41,46],"s":[5],"c":[3],"cc":[],"bc":[]},"87935":{"h":[38],"s":[35],"c":[2],"cc":[],"bc":[]},"87831":{"h":[49],"s":[29,30],"c":[2],"cc":[],"bc":[]},"87828":{"h":[49],"s":[29],"c":[2],"cc":[],"bc":[]},"87558":{"h":[42],"s":[6,8],"c":[3],"cc":[],"bc":[]},"87543":{"h":[42],"s":[6],"c":[3],"cc":[],"bc":[]},"87110":{"h":[21,24,25,30],"s":[15,16,18],"c":[1],"cc":[7],"bc":[3,5]},"87114":{"h":[15,17,29,44,68],"s":[9,10,12,13,23],"c":[1,2],"cc":[5],"bc":[1,4]},"87107":{"h":[11,15,25],"s":[10,13,15],"c":[1],"cc":[2,4,7],"bc":[1,3]},"87829":{"h":[6,49],"s":[30,35],"c":[2],"cc":[],"bc":[]},"87830":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"87824":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"88203":{"h":[54,58,59,66],"s":[27,32,33,42],"c":[2,3],"cc":[],"bc":[]},"88230":{"h":[58],"s":[32,33],"c":[3],"cc":[],"bc":[]},"87747":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88135":{"h":[64,67],"s":[7,27],"c":[3],"cc":[],"bc":[]},"88134":{"h":[63],"s":[27],"c":[1],"cc":[],"bc":[]},"88008":{"h":[34],"s":[31,38],"c":[2],"cc":[],"bc":[]},"88002":{"h":[38,53],"s":[35,37],"c":[2],"cc":[],"bc":[]},"88047":{"h":[34,52],"s":[38],"c":[2],"cc":[],"bc":[]},"87937":{"h":[32,38],"s":[35,36],"c":[2],"cc":[],"bc":[]},"88004":{"h":[33],"s":[38],"c":[2],"cc":[],"bc":[]},"88263":{"h":[55],"s":[41],"c":[2],"cc":[],"bc":[]},"88268":{"h":[54],"s":[34],"c":[2],"cc":[],"bc":[]},"88041":{"h":[39],"s":[28,35],"c":[2],"cc":[],"bc":[]},"88038":{"h":[39],"s":[35],"c":[2],"cc":[],"bc":[]},"88055":{"h":[39],"s":[35],"c":[2],"cc":[],"bc":[]},"87733":{"h":[67],"s":[8],"c":[3],"cc":[],"bc":[]},"88260":{"h":[61,62,66],"s":[27,41,42],"c":[3],"cc":[],"bc":[]},"88262":{"h":[66],"s":[27,42],"c":[3],"cc":[],"bc":[]},"88351":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"87011":{"h":[49,56],"s":[33,35],"c":[1,2],"cc":[],"bc":[]},"88029":{"h":[32],"s":[28],"c":[2],"cc":[],"bc":[]},"87347":{"h":[6],"s":[4],"c":[3],"cc":[],"bc":[]},"87328":{"h":[5,9],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87732":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88314":{"h":[56],"s":[33],"c":[2],"cc":[],"bc":[]},"88340":{"h":[56],"s":[33],"c":[1,2],"cc":[],"bc":[]},"88411":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"87516":{"h":[41],"s":[22],"c":[3],"cc":[],"bc":[]},"87532":{"h":[40,41,46],"s":[5,6],"c":[3],"cc":[],"bc":[]},"87575":{"h":[41],"s":[5,22],"c":[3],"cc":[],"bc":[]},"87419":{"h":[3,65],"s":[2,22],"c":[3],"cc":[],"bc":[]},"87527":{"h":[40,41],"s":[5,6],"c":[3],"cc":[],"bc":[]},"88115":{"h":[64],"s":[27],"c":[3],"cc":[],"bc":[]},"87144":{"h":[23,57,60],"s":[9,22,40],"c":[1,3],"cc":[],"bc":[]},"87413":{"h":[3,65],"s":[2,22],"c":[3],"cc":[],"bc":[]},"87401":{"h":[1,2,3,4,65],"s":[1,2,3,22],"c":[3],"cc":[],"bc":[]},"87364":{"h":[5],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87420":{"h":[4,5],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87421":{"h":[4],"s":[1,3],"c":[3],"cc":[],"bc":[]},"87569":{"h":[70],"s":[8,39],"c":[3],"cc":[],"bc":[]},"87823":{"h":[49],"s":[29],"c":[2],"cc":[],"bc":[]},"87062":{"h":[49],"s":[29,35],"c":[2],"cc":[],"bc":[]},"87517":{"h":[41,42],"s":[6],"c":[3],"cc":[],"bc":[]},"87519":{"h":[42],"s":[6,8],"c":[3],"cc":[],"bc":[]},"88418":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"87002":{"h":[7,8,49],"s":[29,30,39],"c":[1,2],"cc":[],"bc":[]},"87102":{"h":[10,11,14,18],"s":[13,14],"c":[1,2],"cc":[2,6,7],"bc":[1,2,3]},"87059":{"h":[22],"s":[19],"c":[1],"cc":[],"bc":[5]},"87357":{"h":[6],"s":[4],"c":[2],"cc":[],"bc":[]},"87327":{"h":[6],"s":[4,30],"c":[2,3],"cc":[],"bc":[]},"87718":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88103":{"h":[63],"s":[27],"c":[3],"cc":[],"bc":[]},"88005":{"h":[33,34,35,36],"s":[36,38],"c":[2],"cc":[],"bc":[]},"88063":{"h":[34],"s":[31,38],"c":[2],"cc":[],"bc":[]},"88027":{"h":[34],"s":[38],"c":[2],"cc":[],"bc":[]},"88012":{"h":[36,38],"s":[35],"c":[2],"cc":[],"bc":[]},"88040":{"h":[32,39],"s":[28],"c":[2],"cc":[],"bc":[]},"88051":{"h":[39],"s":[35],"c":[2],"cc":[],"bc":[]},"88065":{"h":[39],"s":[28],"c":[2],"cc":[],"bc":[]},"88025":{"h":[39],"s":[35],"c":[2],"cc":[],"bc":[]},"88026":{"h":[39],"s":[28],"c":[2],"cc":[],"bc":[]},"88267":{"h":[66],"s":[27],"c":[3],"cc":[],"bc":[]},"88336":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"87305":{"h":[5,6,9],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87713":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88354":{"h":[54,56],"s":[34],"c":[2],"cc":[],"bc":[]},"88350":{"h":[54,56],"s":[34],"c":[2],"cc":[],"bc":[]},"88310":{"h":[51,54,56],"s":[33,34],"c":[2],"cc":[],"bc":[]},"88311":{"h":[54],"s":[34],"c":[2],"cc":[],"bc":[]},"87551":{"h":[41],"s":[5],"c":[3],"cc":[],"bc":[]},"87518":{"h":[41],"s":[5],"c":[3],"cc":[],"bc":[]},"87539":{"h":[41],"s":[5],"c":[3],"cc":[],"bc":[]},"87522":{"h":[40,46,50],"s":[6,39],"c":[3],"cc":[],"bc":[]},"88126":{"h":[64],"s":[27],"c":[3],"cc":[],"bc":[]},"87731":{"h":[40,70],"s":[8,39],"c":[3],"cc":[],"bc":[]},"87573":{"h":[47,70],"s":[25,39],"c":[3],"cc":[],"bc":[]},"88421":{"h":[70],"s":[8],"c":[3],"cc":[],"bc":[]},"87507":{"h":[43,45,46,48,50],"s":[24,25,39],"c":[3],"cc":[],"bc":[]},"87506":{"h":[46,47],"s":[6,25,39],"c":[3],"cc":[],"bc":[]},"87010":{"h":[50],"s":[19,39],"c":[3],"cc":[],"bc":[]},"87036":{"h":[22,49],"s":[29,35,39],"c":[1,2],"cc":[],"bc":[]},"87513":{"h":[41],"s":[6],"c":[3],"cc":[],"bc":[]},"87061":{"h":[22],"s":[39],"c":[1],"cc":[],"bc":[]},"87105":{"h":[10,12,14,69],"s":[11,14,26,30],"c":[1,2],"cc":[2,6],"bc":[2]},"87122":{"h":[22,27,31],"s":[19,20,21],"c":[1],"cc":[4],"bc":[4]},"87113":{"h":[15,31,44],"s":[10,13,21],"c":[1],"cc":[4],"bc":[1,4]},"87123":{"h":[20,21,22],"s":[16,17,19,20],"c":[1],"cc":[6,9],"bc":[3,5]},"87026":{"h":[69],"s":[22,30],"c":[2],"cc":[],"bc":[1]},"87022":{"h":[69],"s":[30],"c":[2],"cc":[],"bc":[2]},"87116":{"h":[10,18,19,21],"s":[16,17],"c":[1],"cc":[6],"bc":[3]},"88039":{"h":[39],"s":[35],"c":[2],"cc":[],"bc":[]},"88250":{"h":[54,66],"s":[32,34],"c":[2],"cc":[],"bc":[]},"88422":{"h":[40,67],"s":[7,8],"c":[3],"cc":[],"bc":[]},"88007":{"h":[32,33,34,36,38],"s":[35,36,38],"c":[2],"cc":[],"bc":[]},"88052":{"h":[38,53],"s":[35,37],"c":[2],"cc":[],"bc":[]},"87941":{"h":[38],"s":[36],"c":[2],"cc":[],"bc":[]},"88043":{"h":[39],"s":[28,35],"c":[2],"cc":[],"bc":[]},"88353":{"h":[63],"s":[8],"c":[1],"cc":[],"bc":[]},"88009":{"h":[32],"s":[28],"c":[2],"cc":[],"bc":[]},"88265":{"h":[61],"s":[41],"c":[2],"cc":[],"bc":[]},"88316":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"88355":{"h":[56],"s":[33],"c":[1],"cc":[],"bc":[]},"87320":{"h":[5,9],"s":[3,4],"c":[3],"cc":[],"bc":[]},"87722":{"h":[40],"s":[8],"c":[3],"cc":[],"bc":[]},"88317":{"h":[56],"s":[34],"c":[2],"cc":[],"bc":[]},"87017":{"h":[41],"s":[22],"c":[3],"cc":[],"bc":[]},"87528":{"h":[41,65],"s":[5,22],"c":[3],"cc":[],"bc":[]},"87510":{"h":[41],"s":[5,22],"c":[3],"cc":[],"bc":[]},"87549":{"h":[41],"s":[5,6],"c":[3],"cc":[],"bc":[]},"87412":{"h":[3,65],"s":[2,22],"c":[3],"cc":[],"bc":[]},"87533":{"h":[40],"s":[5],"c":[3],"cc":[],"bc":[]},"87531":{"h":[41,42],"s":[5,6],"c":[3],"cc":[],"bc":[]},"87001":{"h":[50,65],"s":[9,19,22],"c":[1,3],"cc":[],"bc":[]},"87410":{"h":[1,3],"s":[2],"c":[3],"cc":[],"bc":[]},"81137":{"h":[3],"s":[2],"c":[3],"cc":[],"bc":[]},"87416":{"h":[2,4],"s":[1,3],"c":[3],"cc":[],"bc":[]},"87417":{"h":[2,4],"s":[1,3],"c":[3],"cc":[],"bc":[]},"87583":{"h":[70],"s":[39],"c":[3],"cc":[],"bc":[]},"87565":{"h":[70],"s":[8,39],"c":[3],"cc":[],"bc":[]},"87056":{"h":[50,70],"s":[19,39],"c":[1,3],"cc":[],"bc":[]},"87540":{"h":[50],"s":[25,39],"c":[3],"cc":[],"bc":[]},"87942":{"h":[49],"s":[35],"c":[2],"cc":[],"bc":[]},"87832":{"h":[38,49],"s":[29,35],"c":[2],"cc":[],"bc":[]},"87006":{"h":[49],"s":[29,30],"c":[2],"cc":[],"bc":[]},"87579":{"h":[42],"s":[6],"c":[3],"cc":[],"bc":[]},"87564":{"h":[41,42],"s":[6],"c":[3],"cc":[],"bc":[]},"87524":{"h":[41,42],"s":[6],"c":[3],"cc":[],"bc":[]},"87063":{"h":[22,70],"s":[39],"c":[1],"cc":[],"bc":[]},"88414":{"h":[67],"s":[7],"c":[3],"cc":[],"bc":[]},"87031":{"h":[7,8,49,69],"s":[29,30,39],"c":[1,2],"cc":[],"bc":[]},"87068":{"h":[8,69],"s":[29,30],"c":[1,2],"cc":[],"bc":[]},"87042":{"h":[8],"s":[29],"c":[1],"cc":[],"bc":[]}};
