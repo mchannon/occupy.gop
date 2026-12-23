@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jobs | Occupy GOP</title>
+<meta name="description" content="Occupy GOP: a grassroots movement to rebuild the Republican Party from the ward up.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="platform.html">Platform</a><a href="organization.html">Organization</a><a href="media.html">Media</a><a href="jobs.html" aria-current="page">Jobs</a><a href="join.html">Join</a></nav>
+<main class="wrap">
+<a href="index.html"><img class="mark" src="img/occupy-gop-logo.png" alt="Occupy GOP home"></a>
+<h1>Jobs</h1>
+<p class="tagline">This country won't be yours until you run for it.</p>
+<p class="blurb">Unlike all the other job postings out there, these are absolutely real. Instead of sending off resumes with cover letters, you have to shake a lot of hands and win a lot of votes.</p>
+<div class="filters">
+<label>ZIP code<input id="zip" inputmode="numeric" maxlength="5" placeholder="87102"></label>
+<label>Level<select id="level"><option value="all">All levels</option><option value="city">Local</option><option value="county">County</option><option value="state">State</option><option value="federal">Federal</option></select></label>
+<label>Type<select id="kind"><option value="all">Everything</option><option value="office">Major offices</option><option value="elected">Other elected seats</option><option value="board">Boards and commissions</option></select></label>
+<label>Sort by<select id="sort"><option value="level">Level</option><option value="pay">Highest pay</option><option value="need">GOP need</option><option value="pop">Least popular race</option></select></label>
+</div>
+<p id="note" class="small" role="status"></p>
+<p id="count" class="small"></p>
+<div id="results"></div>
+<noscript><p>Turn on JavaScript to search the list.</p></noscript>
+<h2>How much of the country we cover</h2>
+<div class="scroll"><table><thead><tr><th>Level</th><th>Covered</th><th>Places started</th><th>Entries with pay filled in</th></tr></thead><tbody id="coverage"></tbody></table></div>
+<p class="small">A place counts once we list any of its offices, so it may still be incomplete. Totals are from the 2022 Census of Governments. School and special districts are not counted in these totals. Board lists may still be missing some.</p>
+<h2>How to read the ratings</h2>
+<p class="small"><strong>Pickup / Retain</strong> shows whether Republicans would be gaining or keeping the seat. <strong>GOP need</strong> and <strong>Race popularity</strong> (more dots, more popular) and <strong>hours</strong> are our editors' rough estimates, not measured data. Titles, pay and rules change: confirm with the clerk or Secretary of State before you file. Figures checked December 2026.</p>
+<h2>Help us finish the list</h2>
+<p>Know a missing office, a wrong number or a better rating? Send it with a link to the source. Want your county or town added? Tell us.</p>
+<p><a class="btn" href="mailto:data@occupy.gop?subject=Jobs%20list%20improvement">Email an improvement</a> <a class="btn alt" href="https://github.com/mchannon/occupy.gop/issues">Open an issue on GitHub</a></p>
+<script src="data.js"></script><script src="jobs.js"></script>
+</main>
+<footer>Not affiliated with any other committee.<br>Contact: <a href="mailto:hello@occupy.gop">hello@occupy.gop</a></footer>
+</body>
+</html>
